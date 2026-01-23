@@ -1,5 +1,5 @@
 # 💫 About Me:
-I am Jayesh Patil<br>I am an B.TECH Student <br>Currently Studying at Sandip University,Nashik<br> I’m currently learning Python And Dta Structure and Algorithm<br>
+I am Jayesh Patil<br>I am an B.TECH Student <br>Currently Studying at Sandip University,Nashik<br> I’m currently learning Python And Dsa Structure and Algorithm<br>
 
 
 ## 🌐 Socials:
